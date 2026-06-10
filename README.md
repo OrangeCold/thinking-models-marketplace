@@ -20,25 +20,43 @@
 
 ## 安装方式
 
-在 Claude Code 中使用 `/plugin` 命令即可安装。支持以下方式：
+本仓库是一个 **Plugin Marketplace**，安装分两步：先添加市场源，再按需安装单个思维模型插件。
 
-### 从 GitHub 仓库安装
+### 第一步：添加市场源
 
-```
-/plugin install git@github.com:OrangeCold/thinking-models-marketplace.git
-```
-
-安装后即可使用所有思维模型技能。
-
-### 按需使用
-
-每个思维模型都是一个独立 skill，安装后直接按需调用即可，无需额外操作：
+在 Claude Code 中执行：
 
 ```
-/prep 用 PREP 模型帮我写一份项目汇报
-/swot 用 SWOT 分析评估这个项目的可行性
-/first-principles 用第一性原理分析这个技术选型
+/plugin marketplace add OrangeCold/thinking-models-marketplace
 ```
+
+添加成功后，可通过 `/plugin` → **Discover** 标签页浏览所有 120 个思维模型插件。
+
+### 第二步：安装需要的插件
+
+按需安装单个思维模型（`<插件名>@<市场名>` 格式）：
+
+```
+/plugin install thinking-prep@thinking-models-marketplace
+/plugin install thinking-swot@thinking-models-marketplace
+/plugin install thinking-first-principles@thinking-models-marketplace
+```
+
+也可以使用 `/plugin` → **Discover** 标签页交互式选择安装。
+
+> **提示：** 插件名格式为 `thinking-<模型英文名>`，完整列表见上表。
+
+### 使用方式
+
+安装后，直接用 `/skill-name` 调用：
+
+```
+/thinking-prep 用 PREP 模型帮我写一份项目汇报
+/thinking-swot 用 SWOT 分析评估这个项目的可行性
+/thinking-first-principles 用第一性原理分析这个技术选型
+```
+
+也可以让 Claude 根据上下文自动加载合适的思维模型。
 
 ## 插件结构
 
