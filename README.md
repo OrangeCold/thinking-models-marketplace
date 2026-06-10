@@ -20,45 +20,24 @@
 
 ## 安装方式
 
-### 安装整个市场
+在 Claude Code 中使用 `/plugin` 命令即可安装。支持以下方式：
 
-```bash
-# 将本仓库添加为 marketplace
-claude plugins add-marketplace thinking-models-marketplace --source directory --path /path/to/this/repo
-
-# 查看可用插件列表
-claude plugins list --marketplace thinking-models-marketplace
-
-# 安装单个思维模型
-claude plugins install thinking-prep --marketplace thinking-models-marketplace
-
-# 安装某个领域的所有模型
-claude plugins install thinking-swot --marketplace thinking-models-marketplace
-```
-
-### 按需安装单个插件
-
-每个思维模型都是一个独立插件，你可以只安装自己需要的：
-
-```bash
-# 安装 PREP 模型（沟通表达）
-claude plugins install thinking-prep --marketplace thinking-models-marketplace
-
-# 安装 SWOT 分析（战略商业）
-claude plugins install thinking-swot --marketplace thinking-models-marketplace
-
-# 安装第一性原理（决策分析）
-claude plugins install thinking-first-principles --marketplace thinking-models-marketplace
-```
-
-## 使用方式
-
-安装后，在 Claude Code 中直接使用对应的 skill：
+### 从 GitHub 仓库安装
 
 ```
-/thinking-prep 用 PREP 模型帮我写一份项目汇报
-/thinking-swot 用 SWOT 分析评估这个项目的可行性
-/thinking-first-principles 用第一性原理分析这个技术选型
+/plugin install git@github.com:OrangeCold/thinking-models-marketplace.git
+```
+
+安装后即可使用所有思维模型技能。
+
+### 按需使用
+
+每个思维模型都是一个独立 skill，安装后直接按需调用即可，无需额外操作：
+
+```
+/prep 用 PREP 模型帮我写一份项目汇报
+/swot 用 SWOT 分析评估这个项目的可行性
+/first-principles 用第一性原理分析这个技术选型
 ```
 
 ## 插件结构
