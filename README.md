@@ -6,17 +6,137 @@
 
 ## 领域分类
 
-| 领域 | 模型数量 | 包含模型 |
-|------|---------|---------|
-| 一、沟通与表达 | 10 个 | PREP、SCR、SCQA、STAR、金字塔原理、SBI、5W2H、乔哈里视窗、非暴力沟通、7C |
-| 二、任务执行与效率 | 13 个 | DOCA、PDCA、GTD、时间管理四象限、SMART、OKR、番茄工作法、艾维·利工作法、WOOP、RACI、看板、清单革命、吃那只青蛙 |
-| 三、决策与问题解决 | 17 个 | 黄金圈法则、第一性原理、MECE、5 Why、六顶思考帽、系统思考、事前验尸、10/10/10、二阶思维、逆向思维、决策树、Cynefin、奥卡姆剃刀、汉隆剃刀、KT 决策法、德尔菲法、瓶颈理论 |
-| 四、战略与商业模式 | 23 个 | SWOT、PEST、波特五力、3C、BCG、安索夫、商业模式画布、蓝海战略、价值链、VRIO、核心竞争力、飞轮效应、跨越鸿沟、精益创业、颠覆性创新、AARRR、RFM、KANO、STP、4P、长尾、网络效应、技术采用生命周期 |
-| 五、领导力与管理 | 12 个 | GROW、情境领导、马斯洛、赫兹伯格、能力意愿矩阵、ADKAR、变革曲线、福格行为模型、习惯回路、双环学习、心流、平衡计分卡 |
-| 六、学习与认知 | 9 个 | 费曼学习法、刻意练习、学习金字塔、DIKW、间隔重复、布鲁姆认知分类、批判性思维、知识诅咒、类比思维 |
-| 七、创新与设计思维 | 7 个 | 设计思维、SCAMPER、迪士尼创意策略、横向思维、同理心地图、用户旅程地图、减法思维 |
-| 八、心智模型与认知偏误 | 14 个 | 帕累托法则、幸存者偏差、损失厌恶、沉没成本、确认偏误、锚定效应、框架效应、邓宁-克鲁格、峰终定律、基本归因错误、光环效应、社会认同、宜家效应、稀缺心态 |
-| 九、系统与投资智慧 | 15 个 | 复利思维、安全边际、能力圈、反脆弱、黑天鹅、杠铃策略、熵增定律、机会成本、比较优势、路径依赖、供需法则、引爆点、均值回归、生态位、冗余备份 |
+| 模型名称 | 插件名 |
+|---------|--------|
+| | **一、沟通与表达（10 个）** |
+| PREP | `thinking-prep` |
+| SCR | `thinking-scr` |
+| SCQA | `thinking-scqa` |
+| STAR | `thinking-star` |
+| 金字塔原理 | `thinking-pyramid` |
+| SBI | `thinking-sbi` |
+| 5W2H | `thinking-5w2h` |
+| 乔哈里视窗 | `thinking-johari` |
+| 非暴力沟通 | `thinking-nvc` |
+| 7C | `thinking-7c` |
+| | **二、任务执行与效率（13 个）** |
+| DOCA | `thinking-doca` |
+| PDCA | `thinking-pdca` |
+| GTD | `thinking-gtd` |
+| 时间管理四象限 | `thinking-eisenhower` |
+| SMART | `thinking-smart` |
+| OKR | `thinking-okr` |
+| 番茄工作法 | `thinking-pomodoro` |
+| 艾维·利工作法 | `thinking-ivy-lee` |
+| WOOP | `thinking-woop` |
+| RACI | `thinking-raci` |
+| 看板 | `thinking-kanban` |
+| 清单革命 | `thinking-checklist` |
+| 吃那只青蛙 | `thinking-eat-frog` |
+| | **三、决策与问题解决（17 个）** |
+| 黄金圈法则 | `thinking-golden-circle` |
+| 第一性原理 | `thinking-first-principles` |
+| MECE | `thinking-mece` |
+| 5 Why | `thinking-5why` |
+| 六顶思考帽 | `thinking-six-hats` |
+| 系统思考 | `thinking-systems` |
+| 事前验尸 | `thinking-premortem` |
+| 10/10/10 | `thinking-10-10-10` |
+| 二阶思维 | `thinking-second-order` |
+| 逆向思维 | `thinking-inversion` |
+| 决策树 | `thinking-decision-tree` |
+| Cynefin | `thinking-cynefin` |
+| 奥卡姆剃刀 | `thinking-occams-razor` |
+| 汉隆剃刀 | `thinking-hanlons-razor` |
+| KT 决策法 | `thinking-kt` |
+| 德尔菲法 | `thinking-delphi` |
+| 瓶颈理论 | `thinking-toc` |
+| | **四、战略与商业模式（23 个）** |
+| SWOT | `thinking-swot` |
+| PEST | `thinking-pest` |
+| 波特五力 | `thinking-porter-five-forces` |
+| 3C | `thinking-3c` |
+| BCG | `thinking-bcg` |
+| 安索夫 | `thinking-ansoff` |
+| 商业模式画布 | `thinking-business-model-canvas` |
+| 蓝海战略 | `thinking-blue-ocean` |
+| 价值链 | `thinking-value-chain` |
+| VRIO | `thinking-vrio` |
+| 核心竞争力 | `thinking-core-competence` |
+| 飞轮效应 | `thinking-flywheel` |
+| 跨越鸿沟 | `thinking-crossing-chasm` |
+| 精益创业 | `thinking-lean-startup` |
+| 颠覆性创新 | `thinking-disruptive-innovation` |
+| AARRR | `thinking-aarrr` |
+| RFM | `thinking-rfm` |
+| KANO | `thinking-kano` |
+| STP | `thinking-stp` |
+| 4P | `thinking-4p` |
+| 长尾 | `thinking-long-tail` |
+| 网络效应 | `thinking-network-effects` |
+| 技术采用生命周期 | `thinking-tech-adoption` |
+| | **五、领导力与管理（12 个）** |
+| GROW | `thinking-grow` |
+| 情境领导 | `thinking-situational-leadership` |
+| 马斯洛 | `thinking-maslow` |
+| 赫兹伯格 | `thinking-hertzberg` |
+| 能力意愿矩阵 | `thinking-will-skill` |
+| ADKAR | `thinking-adkar` |
+| 变革曲线 | `thinking-change-curve` |
+| 福格行为模型 | `thinking-fogg` |
+| 习惯回路 | `thinking-habit-loop` |
+| 双环学习 | `thinking-double-loop` |
+| 心流 | `thinking-flow` |
+| 平衡计分卡 | `thinking-bsc` |
+| | **六、学习与认知（9 个）** |
+| 费曼学习法 | `thinking-feynman` |
+| 刻意练习 | `thinking-deliberate-practice` |
+| 学习金字塔 | `thinking-learning-pyramid` |
+| DIKW | `thinking-dikw` |
+| 间隔重复 | `thinking-spaced-repetition` |
+| 布鲁姆认知分类 | `thinking-bloom` |
+| 批判性思维 | `thinking-critical-thinking` |
+| 知识诅咒 | `thinking-curse-of-knowledge` |
+| 类比思维 | `thinking-analogy` |
+| | **七、创新与设计思维（7 个）** |
+| 设计思维 | `thinking-design-thinking` |
+| SCAMPER | `thinking-scamper` |
+| 迪士尼创意策略 | `thinking-disney-strategy` |
+| 横向思维 | `thinking-lateral` |
+| 同理心地图 | `thinking-empathy-map` |
+| 用户旅程地图 | `thinking-journey-map` |
+| 减法思维 | `thinking-subtraction` |
+| | **八、心智模型与认知偏误（14 个）** |
+| 帕累托法则 | `thinking-pareto` |
+| 幸存者偏差 | `thinking-survivorship-bias` |
+| 损失厌恶 | `thinking-loss-aversion` |
+| 沉没成本 | `thinking-sunk-cost` |
+| 确认偏误 | `thinking-confirmation-bias` |
+| 锚定效应 | `thinking-anchoring` |
+| 框架效应 | `thinking-framing` |
+| 邓宁-克鲁格 | `thinking-dunning-kruger` |
+| 峰终定律 | `thinking-peak-end` |
+| 基本归因错误 | `thinking-fundamental-attribution` |
+| 光环效应 | `thinking-halo-effect` |
+| 社会认同 | `thinking-social-proof` |
+| 宜家效应 | `thinking-ikea-effect` |
+| 稀缺心态 | `thinking-scarcity-mindset` |
+| | **九、系统与投资智慧（15 个）** |
+| 复利思维 | `thinking-compound` |
+| 安全边际 | `thinking-margin-of-safety` |
+| 能力圈 | `thinking-circle-of-competence` |
+| 反脆弱 | `thinking-antifragile` |
+| 黑天鹅 | `thinking-black-swan` |
+| 杠铃策略 | `thinking-barbell` |
+| 熵增定律 | `thinking-entropy` |
+| 机会成本 | `thinking-opportunity-cost` |
+| 比较优势 | `thinking-comparative-advantage` |
+| 路径依赖 | `thinking-path-dependence` |
+| 供需法则 | `thinking-supply-demand` |
+| 引爆点 | `thinking-tipping-point` |
+| 均值回归 | `thinking-mean-reversion` |
+| 生态位 | `thinking-ecological-niche` |
+| 冗余备份 | `thinking-redundancy` |
 
 ## 安装方式
 
@@ -44,7 +164,7 @@
 
 也可以使用 `/plugin` → **Discover** 标签页交互式选择安装。
 
-> **提示：** 插件名格式为 `thinking-<模型英文名>`，完整列表见上表。
+> **提示：** 完整的模型→插件名映射见上方「领域分类」表。安装命令格式为 `/plugin install <插件名>@thinking-models-marketplace`。
 
 ### 使用方式
 
