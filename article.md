@@ -89,34 +89,32 @@ XXX 团队使用 Rust 重写后，崩溃率下降了 95%
 
 ### 第一步：添加插件市场
 
-```bash
-claude plugins add-marketplace thinking-models \
-  --source github \
-  --repo <your-repo>/thinking-models-skill
+在 Claude Code 中执行：
+
+```
+/plugin marketplace add OrangeCold/thinking-models-marketplace
 ```
 
-### 第二步：浏览可用模型
+添加成功后，可通过 `/plugin` → **Discover** 标签页浏览所有 120 个思维模型。
 
-```bash
-claude plugins list --marketplace thinking-models
+### 第二步：按需安装
+
+只安装你需要的模型（`插件名@市场名` 格式）：
+
 ```
-
-### 第三步：按需安装
-
-只安装你需要的模型，按领域或按名称选择：
-
-```bash
 # 安装 SWOT 分析
-claude plugins install thinking-swot
+/plugin install thinking-swot@thinking-models-marketplace
 
 # 安装第一性原理
-claude plugins install thinking-first-principles
+/plugin install thinking-first-principles@thinking-models-marketplace
 
 # 安装费曼学习法
-claude plugins install thinking-feynman
+/plugin install thinking-feynman@thinking-models-marketplace
 ```
 
-### 第四步：开始使用
+也可以使用 `/plugin` → **Discover** 标签页交互式选择安装。
+
+### 第三步：开始使用
 
 在 Claude Code 中直接调用：
 
@@ -191,14 +189,14 @@ A：目前这些插件面向 Claude Code 设计。如果你在其他平台使用
 
 ## 🚀 立即开始
 
-```bash
+```
 # 1. 添加市场
-claude plugins add-marketplace thinking-models --source github --repo <repo-url>
+/plugin marketplace add OrangeCold/thinking-models-marketplace
 
 # 2. 安装你最需要的模型
-claude plugins install thinking-swot
-claude plugins install thinking-first-principles
-claude plugins install thinking-pyramid
+/plugin install thinking-swot@thinking-models-marketplace
+/plugin install thinking-first-principles@thinking-models-marketplace
+/plugin install thinking-pyramid@thinking-models-marketplace
 
 # 3. 开始使用
 # 在 Claude Code 中输入 /thinking-swot 开始分析！
