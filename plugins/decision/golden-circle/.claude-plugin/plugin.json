@@ -1,0 +1,18 @@
+{
+  "name": "thinking-golden-circle",
+  "description": "黄金圈法则思维模型 — Why→How→What，从内核思考的激励与决策方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "golden-circle"
+  ],
+  "skills": [
+    "./skills/golden-circle"
+  ]
+}

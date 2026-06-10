@@ -1,0 +1,18 @@
+{
+  "name": "thinking-decision-tree",
+  "description": "决策树思维模型 — 选项、概率及结果的树状图，量化不确定决策方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "decision-tree"
+  ],
+  "skills": [
+    "./skills/decision-tree"
+  ]
+}

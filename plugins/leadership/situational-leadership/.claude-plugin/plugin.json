@@ -1,0 +1,18 @@
+{
+  "name": "thinking-situational-leadership",
+  "description": "情境领导思维模型 — 告知/推销/参与/授权四种风格，根据准备度灵活管理",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "leadership",
+    "situational-leadership"
+  ],
+  "skills": [
+    "./skills/situational-leadership"
+  ]
+}

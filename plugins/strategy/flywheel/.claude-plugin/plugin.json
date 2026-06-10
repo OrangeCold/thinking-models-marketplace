@@ -1,0 +1,18 @@
+{
+  "name": "thinking-flywheel",
+  "description": "飞轮效应思维模型 — 各业务像咬合齿轮积累动量，长期增长战略",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "flywheel"
+  ],
+  "skills": [
+    "./skills/flywheel"
+  ]
+}

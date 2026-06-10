@@ -1,0 +1,18 @@
+{
+  "name": "thinking-bcg",
+  "description": "波士顿矩阵(BCG)思维模型 — 明星/金牛/问题/瘦狗，业务组合管理框架",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "bcg"
+  ],
+  "skills": [
+    "./skills/bcg"
+  ]
+}

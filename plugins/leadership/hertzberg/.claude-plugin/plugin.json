@@ -1,0 +1,18 @@
+{
+  "name": "thinking-hertzberg",
+  "description": "赫兹伯格双因素思维模型 — 保健因素+激励因素，员工满意度管理方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "leadership",
+    "hertzberg"
+  ],
+  "skills": [
+    "./skills/hertzberg"
+  ]
+}

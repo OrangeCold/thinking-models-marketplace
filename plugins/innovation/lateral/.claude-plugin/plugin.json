@@ -1,0 +1,18 @@
+{
+  "name": "thinking-lateral",
+  "description": "横向思维思维模型 — 引入随机要素、挑战假设，突破性创意方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "innovation",
+    "lateral"
+  ],
+  "skills": [
+    "./skills/lateral"
+  ]
+}

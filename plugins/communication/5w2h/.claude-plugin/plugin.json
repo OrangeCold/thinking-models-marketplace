@@ -1,0 +1,18 @@
+{
+  "name": "thinking-5w2h",
+  "description": "5W2H 思维模型思维模型 — What/Why/Where/When/Who/How/How much，全面描述问题清单",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "communication",
+    "5w2h"
+  ],
+  "skills": [
+    "./skills/5w2h"
+  ]
+}

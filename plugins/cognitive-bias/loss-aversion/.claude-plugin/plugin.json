@@ -1,0 +1,18 @@
+{
+  "name": "thinking-loss-aversion",
+  "description": "损失厌恶思维模型 — 等量损失的痛苦远强于获得的快乐，量化得失减少情绪影响",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "cognitive-bias",
+    "loss-aversion"
+  ],
+  "skills": [
+    "./skills/loss-aversion"
+  ]
+}

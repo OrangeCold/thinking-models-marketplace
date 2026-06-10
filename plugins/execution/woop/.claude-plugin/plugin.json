@@ -1,0 +1,18 @@
+{
+  "name": "thinking-woop",
+  "description": "WOOP 模型思维模型 — 愿望→结果→障碍→计划，心理对照让愿望落地的方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "execution",
+    "woop"
+  ],
+  "skills": [
+    "./skills/woop"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "thinking-ikea-effect",
+  "description": "宜家效应思维模型 — 对自己参与创造的事物给予更高估值，客观评估警惕情感溢价",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "cognitive-bias",
+    "ikea-effect"
+  ],
+  "skills": [
+    "./skills/ikea-effect"
+  ]
+}

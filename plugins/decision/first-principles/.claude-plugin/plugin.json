@@ -1,0 +1,18 @@
+{
+  "name": "thinking-first-principles",
+  "description": "第一性原理思维模型 — 分解到最基本真理再重构方案，突破性创新思维",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "first-principles"
+  ],
+  "skills": [
+    "./skills/first-principles"
+  ]
+}

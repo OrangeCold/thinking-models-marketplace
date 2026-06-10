@@ -1,0 +1,18 @@
+{
+  "name": "thinking-redundancy",
+  "description": "冗余备份思维模型 — 为关键系统设置备份，工程与系统安全方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "redundancy"
+  ],
+  "skills": [
+    "./skills/redundancy"
+  ]
+}

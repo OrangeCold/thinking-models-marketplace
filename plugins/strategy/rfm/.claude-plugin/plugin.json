@@ -1,0 +1,18 @@
+{
+  "name": "thinking-rfm",
+  "description": "RFM 模型思维模型 — 最近消费/频率/金额，客户价值衡量方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "rfm"
+  ],
+  "skills": [
+    "./skills/rfm"
+  ]
+}

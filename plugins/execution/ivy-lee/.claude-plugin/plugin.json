@@ -1,0 +1,18 @@
+{
+  "name": "thinking-ivy-lee",
+  "description": "艾维·利工作法思维模型 — 每天6件最重要的事按顺序完成，每日聚焦的高效方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "execution",
+    "ivy-lee"
+  ],
+  "skills": [
+    "./skills/ivy-lee"
+  ]
+}

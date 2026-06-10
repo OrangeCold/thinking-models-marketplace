@@ -1,0 +1,18 @@
+{
+  "name": "thinking-core-competence",
+  "description": "核心竞争力思维模型 — 独特价值+难以复制，战略壁垒构建方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "core-competence"
+  ],
+  "skills": [
+    "./skills/core-competence"
+  ]
+}

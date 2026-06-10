@@ -1,0 +1,18 @@
+{
+  "name": "thinking-spaced-repetition",
+  "description": "间隔重复思维模型 — 科学安排复习间隔，对抗遗忘曲线的记忆方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "learning",
+    "spaced-repetition"
+  ],
+  "skills": [
+    "./skills/spaced-repetition"
+  ]
+}

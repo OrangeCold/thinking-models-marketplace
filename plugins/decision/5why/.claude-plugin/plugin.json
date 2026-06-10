@@ -1,0 +1,18 @@
+{
+  "name": "thinking-5why",
+  "description": "5 Why 分析法思维模型 — 连问五个为什么，挖出根本原因的分析方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "5why"
+  ],
+  "skills": [
+    "./skills/5why"
+  ]
+}

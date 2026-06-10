@@ -1,0 +1,18 @@
+{
+  "name": "thinking-barbell",
+  "description": "杠铃策略思维模型 — 一端极度保守一端极度冒险，收益与风险组合方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "barbell"
+  ],
+  "skills": [
+    "./skills/barbell"
+  ]
+}

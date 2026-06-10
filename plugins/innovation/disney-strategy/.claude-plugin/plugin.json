@@ -1,0 +1,18 @@
+{
+  "name": "thinking-disney-strategy",
+  "description": "迪士尼创意策略思维模型 — 梦想家/实干家/批评家三角色，分角色激发创造力",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "innovation",
+    "disney-strategy"
+  ],
+  "skills": [
+    "./skills/disney-strategy"
+  ]
+}

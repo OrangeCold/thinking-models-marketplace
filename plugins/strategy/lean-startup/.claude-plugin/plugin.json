@@ -1,0 +1,18 @@
+{
+  "name": "thinking-lean-startup",
+  "description": "精益创业思维模型 — MVP→衡量→认知，快速迭代验证的创业方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "lean-startup"
+  ],
+  "skills": [
+    "./skills/lean-startup"
+  ]
+}

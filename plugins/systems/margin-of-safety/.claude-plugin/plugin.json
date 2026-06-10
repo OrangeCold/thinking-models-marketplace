@@ -1,0 +1,18 @@
+{
+  "name": "thinking-margin-of-safety",
+  "description": "安全边际思维模型 — 留足应对错误的冗余空间，风险管理方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "margin-of-safety"
+  ],
+  "skills": [
+    "./skills/margin-of-safety"
+  ]
+}

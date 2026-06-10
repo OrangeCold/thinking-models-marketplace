@@ -1,0 +1,18 @@
+{
+  "name": "thinking-circle-of-competence",
+  "description": "能力圈思维模型 — 清楚边界只在球场内竞争，专注优势领域",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "circle-of-competence"
+  ],
+  "skills": [
+    "./skills/circle-of-competence"
+  ]
+}

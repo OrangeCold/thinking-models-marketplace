@@ -1,0 +1,18 @@
+{
+  "name": "thinking-premortem",
+  "description": "事前验尸思维模型 — 假设已惨败倒推原因，提前规避风险的逆向思维",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "premortem"
+  ],
+  "skills": [
+    "./skills/premortem"
+  ]
+}

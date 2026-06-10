@@ -1,0 +1,18 @@
+{
+  "name": "thinking-cynefin",
+  "description": "Cynefin 框架思维模型 — 简单/繁杂/复杂/混沌/无序五域，选择正确的应对策略",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "cynefin"
+  ],
+  "skills": [
+    "./skills/cynefin"
+  ]
+}

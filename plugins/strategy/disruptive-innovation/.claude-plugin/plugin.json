@@ -1,0 +1,18 @@
+{
+  "name": "thinking-disruptive-innovation",
+  "description": "颠覆性创新思维模型 — 从低端/新市场切入，挑战在位巨头的创新策略",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "disruptive-innovation"
+  ],
+  "skills": [
+    "./skills/disruptive-innovation"
+  ]
+}

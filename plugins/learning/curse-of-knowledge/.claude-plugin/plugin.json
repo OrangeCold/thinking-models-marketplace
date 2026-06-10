@@ -1,0 +1,18 @@
+{
+  "name": "thinking-curse-of-knowledge",
+  "description": "知识诅咒思维模型 — 知道某事后难以想象不知道的状态，教学与沟通的认知偏误",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "learning",
+    "curse-of-knowledge"
+  ],
+  "skills": [
+    "./skills/curse-of-knowledge"
+  ]
+}

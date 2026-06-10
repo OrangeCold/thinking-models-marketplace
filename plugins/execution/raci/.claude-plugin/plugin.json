@@ -1,0 +1,18 @@
+{
+  "name": "thinking-raci",
+  "description": "RACI 矩阵思维模型 — 谁负责/谁批准/咨询谁/通知谁，责任划分的协作框架",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "execution",
+    "raci"
+  ],
+  "skills": [
+    "./skills/raci"
+  ]
+}

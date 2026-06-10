@@ -1,0 +1,18 @@
+{
+  "name": "thinking-journey-map",
+  "description": "用户旅程地图思维模型 — 全流程体验、痛点和情绪可视化，用户体验优化工具",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "innovation",
+    "journey-map"
+  ],
+  "skills": [
+    "./skills/journey-map"
+  ]
+}

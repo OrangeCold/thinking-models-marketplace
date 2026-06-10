@@ -1,0 +1,18 @@
+{
+  "name": "thinking-dikw",
+  "description": "DIKW 金字塔思维模型 — 数据→信息→知识→智慧，认知深化的层次模型",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "learning",
+    "dikw"
+  ],
+  "skills": [
+    "./skills/dikw"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "thinking-peak-end",
+  "description": "峰终定律思维模型 — 体验评价取决于最高峰和结束时的感觉，优化关键时刻",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "cognitive-bias",
+    "peak-end"
+  ],
+  "skills": [
+    "./skills/peak-end"
+  ]
+}

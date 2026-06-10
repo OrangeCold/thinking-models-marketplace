@@ -1,0 +1,18 @@
+{
+  "name": "thinking-design-thinking",
+  "description": "设计思维思维模型 — 共情→定义→构思→原型→测试，以人为中心的创新方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "innovation",
+    "design-thinking"
+  ],
+  "skills": [
+    "./skills/design-thinking"
+  ]
+}

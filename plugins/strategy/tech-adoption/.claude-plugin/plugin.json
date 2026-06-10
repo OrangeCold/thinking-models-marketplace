@@ -1,0 +1,18 @@
+{
+  "name": "thinking-tech-adoption",
+  "description": "技术采用生命周期思维模型 — 创新者→早期采用者→早期大众→晚期大众→落后者，产品扩散规律",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "tech-adoption"
+  ],
+  "skills": [
+    "./skills/tech-adoption"
+  ]
+}

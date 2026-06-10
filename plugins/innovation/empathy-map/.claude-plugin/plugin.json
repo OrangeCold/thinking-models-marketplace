@@ -1,0 +1,18 @@
+{
+  "name": "thinking-empathy-map",
+  "description": "同理心地图思维模型 — 所说/所想/所做/所感，用户洞察的设计工具",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "innovation",
+    "empathy-map"
+  ],
+  "skills": [
+    "./skills/empathy-map"
+  ]
+}

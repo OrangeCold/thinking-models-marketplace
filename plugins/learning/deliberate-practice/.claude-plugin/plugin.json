@@ -1,0 +1,18 @@
+{
+  "name": "thinking-deliberate-practice",
+  "description": "刻意练习思维模型 — 有目标、专注、跳出舒适区、含反馈的技能精进方法，",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "learning",
+    "deliberate-practice"
+  ],
+  "skills": [
+    "./skills/deliberate-practice"
+  ]
+}

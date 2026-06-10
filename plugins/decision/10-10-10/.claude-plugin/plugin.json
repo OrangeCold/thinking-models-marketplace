@@ -1,0 +1,18 @@
+{
+  "name": "thinking-10-10-10",
+  "description": "10/10/10 法则思维模型 — 10分钟/10个月/10年后审视，缓解短期情绪干扰",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "10-10-10"
+  ],
+  "skills": [
+    "./skills/10-10-10"
+  ]
+}

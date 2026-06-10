@@ -1,0 +1,18 @@
+{
+  "name": "thinking-swot",
+  "description": "SWOT 分析思维模型 — 优势/劣势/机会/威胁，战略规划基础框架",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "swot"
+  ],
+  "skills": [
+    "./skills/swot"
+  ]
+}

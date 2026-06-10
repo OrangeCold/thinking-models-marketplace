@@ -1,0 +1,18 @@
+{
+  "name": "thinking-pyramid",
+  "description": "金字塔原理思维模型 — 结论先行，以上统下",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "communication",
+    "pyramid"
+  ],
+  "skills": [
+    "./skills/pyramid"
+  ]
+}

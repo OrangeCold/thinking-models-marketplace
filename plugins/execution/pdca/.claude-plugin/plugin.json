@@ -1,0 +1,18 @@
+{
+  "name": "thinking-pdca",
+  "description": "PDCA 循环思维模型 — Plan→Do→Check→Act，持续改善质量与流程的经典方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "execution",
+    "pdca"
+  ],
+  "skills": [
+    "./skills/pdca"
+  ]
+}

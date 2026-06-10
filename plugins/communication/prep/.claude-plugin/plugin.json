@@ -1,0 +1,18 @@
+{
+  "name": "thinking-prep",
+  "description": "PREP 思维模型思维模型 — 观点→理由→案例→重申观点，高效汇报和演讲的结构化表达框架",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "communication",
+    "prep"
+  ],
+  "skills": [
+    "./skills/prep"
+  ]
+}

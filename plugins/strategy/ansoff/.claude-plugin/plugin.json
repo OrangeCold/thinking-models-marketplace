@@ -1,0 +1,18 @@
+{
+  "name": "thinking-ansoff",
+  "description": "安索夫矩阵思维模型 — 老/新产品 × 老/新市场，增长策略分析框架",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "ansoff"
+  ],
+  "skills": [
+    "./skills/ansoff"
+  ]
+}

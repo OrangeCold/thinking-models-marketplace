@@ -1,0 +1,18 @@
+{
+  "name": "thinking-dunning-kruger",
+  "description": "邓宁-克鲁格效应思维模型 — 能力差的人高估自己强者反而低估，寻求外部反馈",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "cognitive-bias",
+    "dunning-kruger"
+  ],
+  "skills": [
+    "./skills/dunning-kruger"
+  ]
+}

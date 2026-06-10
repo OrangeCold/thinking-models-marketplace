@@ -1,0 +1,18 @@
+{
+  "name": "thinking-path-dependence",
+  "description": "路径依赖思维模型 — 初始选择自我强化影响未来走向，战略选择方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "path-dependence"
+  ],
+  "skills": [
+    "./skills/path-dependence"
+  ]
+}

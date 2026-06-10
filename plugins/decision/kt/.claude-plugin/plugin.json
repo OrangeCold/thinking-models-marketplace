@@ -1,0 +1,18 @@
+{
+  "name": "thinking-kt",
+  "description": "KT 决策法思维模型 — 情境→问题→决策→潜在问题，四步理性决策方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "kt"
+  ],
+  "skills": [
+    "./skills/kt"
+  ]
+}

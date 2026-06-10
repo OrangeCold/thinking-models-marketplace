@@ -1,0 +1,18 @@
+{
+  "name": "thinking-long-tail",
+  "description": "长尾理论思维模型 — 冷门产品聚合的市场潜力，互联网商业模式",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "long-tail"
+  ],
+  "skills": [
+    "./skills/long-tail"
+  ]
+}

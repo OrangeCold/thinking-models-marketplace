@@ -1,0 +1,18 @@
+{
+  "name": "thinking-bloom",
+  "description": "布鲁姆认知分类思维模型 — 记忆→理解→应用→分析→评价→创造，思维能力层级",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "learning",
+    "bloom"
+  ],
+  "skills": [
+    "./skills/bloom"
+  ]
+}

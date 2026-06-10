@@ -1,0 +1,18 @@
+{
+  "name": "thinking-okr",
+  "description": "OKR思维模型 — 目标与关键结果，团队对齐和激发挑战的目标管理框架",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "execution",
+    "okr"
+  ],
+  "skills": [
+    "./skills/okr"
+  ]
+}

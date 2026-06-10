@@ -1,0 +1,18 @@
+{
+  "name": "thinking-delphi",
+  "description": "德尔菲法思维模型 — 多轮背对背专家征询，群体意见收敛的决策方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "delphi"
+  ],
+  "skills": [
+    "./skills/delphi"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "thinking-nvc",
+  "description": "非暴力沟通思维模型 — 观察→感受→需要→请求，化解冲突的共情沟通方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "communication",
+    "nvc"
+  ],
+  "skills": [
+    "./skills/nvc"
+  ]
+}

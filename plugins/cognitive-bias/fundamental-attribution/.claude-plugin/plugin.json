@@ -1,0 +1,18 @@
+{
+  "name": "thinking-fundamental-attribution",
+  "description": "基本归因错误思维模型 — 归因他人行为为特质忽略环境，考虑情境因素",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "cognitive-bias",
+    "fundamental-attribution"
+  ],
+  "skills": [
+    "./skills/fundamental-attribution"
+  ]
+}

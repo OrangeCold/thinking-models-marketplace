@@ -1,0 +1,18 @@
+{
+  "name": "thinking-eat-frog",
+  "description": "吃那只青蛙思维模型 — 每天先完成最困难的事，克服拖延的执行策略",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "execution",
+    "eat-frog"
+  ],
+  "skills": [
+    "./skills/eat-frog"
+  ]
+}

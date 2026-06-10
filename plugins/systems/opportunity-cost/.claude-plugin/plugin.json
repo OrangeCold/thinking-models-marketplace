@@ -1,0 +1,18 @@
+{
+  "name": "thinking-opportunity-cost",
+  "description": "机会成本思维模型 — 为得到一个东西放弃的最大价值，资源分配方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "opportunity-cost"
+  ],
+  "skills": [
+    "./skills/opportunity-cost"
+  ]
+}

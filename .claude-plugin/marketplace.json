@@ -1,0 +1,853 @@
+{
+  "name": "thinking-models-marketplace",
+  "id": "thinking-models-marketplace",
+  "owner": {
+    "name": "thinking-models-community"
+  },
+  "metadata": {
+    "description": "120 个经典思维模型技能插件，覆盖沟通表达、任务执行、决策分析、战略商业、领导管理、学习认知、创新设计、认知偏误和系统投资智慧 9 大领域。每个思维模型一个独立插件，用户可按需选择安装。",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "thinking-prep",
+      "source": "./plugins/communication/prep",
+      "description": "PREP 思维模型 — 观点→理由→案例→重申观点，高效汇报和演讲的结构化表达框架",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-scr",
+      "source": "./plugins/communication/scr",
+      "description": "SCR 思维模型 — 情境→冲突→解决，讲清复杂问题的故事化表达框架",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-scqa",
+      "source": "./plugins/communication/scqa",
+      "description": "SCQA 思维模型 — 情境→冲突→问题→答案，突出方案价值的问题驱动表达",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-star",
+      "source": "./plugins/communication/star",
+      "description": "STAR 法则 — 情境→任务→行动→结果，面试与复盘的经验叙事框架",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-pyramid",
+      "source": "./plugins/communication/pyramid",
+      "description": "金字塔原理 — 结论先行，以上统下，归类分组，逻辑递进的结构化思考与表达方法",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-sbi",
+      "source": "./plugins/communication/sbi",
+      "description": "SBI 反馈模型 — 情境→行为→影响，客观不伤人的结构化反馈方法",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-5w2h",
+      "source": "./plugins/communication/5w2h",
+      "description": "5W2H 思维模型 — What/Why/Where/When/Who/How/How much，全面描述问题清单",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-johari",
+      "source": "./plugins/communication/johari",
+      "description": "乔哈里视窗 — 开放区、盲区、隐藏区、未知区，增进自我认知与沟通效率",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-nvc",
+      "source": "./plugins/communication/nvc",
+      "description": "非暴力沟通 — 观察→感受→需要→请求，化解冲突的共情沟通方法",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-7c",
+      "source": "./plugins/communication/7c",
+      "description": "7C 原则 — 清晰、简洁、具体、准确、连贯、完整、礼貌，书面沟通质量标准",
+      "version": "1.0.0",
+      "category": "communication"
+    },
+    {
+      "name": "thinking-doca",
+      "source": "./plugins/execution/doca",
+      "description": "DOCA 模型 — 定义任务→组织资源→过程控制→行动调整，闭环执行工具",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-pdca",
+      "source": "./plugins/execution/pdca",
+      "description": "PDCA 循环 — Plan→Do→Check→Act，持续改善质量与流程的经典方法",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-gtd",
+      "source": "./plugins/execution/gtd",
+      "description": "GTD 工作法 — 收集→整理→组织→回顾→执行，清空大脑专注当下",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-eisenhower",
+      "source": "./plugins/execution/eisenhower",
+      "description": "时间管理四象限 — 按重要/紧急划分，投入第二象限，精力分配与优先级管理",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-smart",
+      "source": "./plugins/execution/smart",
+      "description": "SMART 原则 — 具体、可衡量、可达成、相关、有时间限制的目标设定方法",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-okr",
+      "source": "./plugins/execution/okr",
+      "description": "OKR — 目标与关键结果，团队对齐和激发挑战的目标管理框架",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-pomodoro",
+      "source": "./plugins/execution/pomodoro",
+      "description": "番茄工作法 — 25分钟专注+5分钟休息，对抗分心的时间管理技巧",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-ivy-lee",
+      "source": "./plugins/execution/ivy-lee",
+      "description": "艾维·利工作法 — 每天6件最重要的事按顺序完成，每日聚焦的高效方法",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-woop",
+      "source": "./plugins/execution/woop",
+      "description": "WOOP 模型 — 愿望→结果→障碍→计划，心理对照让愿望落地的方法",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-raci",
+      "source": "./plugins/execution/raci",
+      "description": "RACI 矩阵 — 谁负责/谁批准/咨询谁/通知谁，责任划分的协作框架",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-kanban",
+      "source": "./plugins/execution/kanban",
+      "description": "看板 — 可视化任务，限制在制品数量，拉动式生产管理方法",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-checklist",
+      "source": "./plugins/execution/checklist",
+      "description": "清单革命 — 用外部清单弥补记忆局限，减少无能之错",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-eat-frog",
+      "source": "./plugins/execution/eat-frog",
+      "description": "吃那只青蛙 — 每天先完成最困难的事，克服拖延的执行策略",
+      "version": "1.0.0",
+      "category": "execution"
+    },
+    {
+      "name": "thinking-golden-circle",
+      "source": "./plugins/decision/golden-circle",
+      "description": "黄金圈法则 — Why→How→What，从内核思考的激励与决策方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-first-principles",
+      "source": "./plugins/decision/first-principles",
+      "description": "第一性原理 — 分解到最基本真理再重构方案，突破性创新思维",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-mece",
+      "source": "./plugins/decision/mece",
+      "description": "MECE 原则 — 相互独立、完全穷尽，不重叠不遗漏的分析方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-5why",
+      "source": "./plugins/decision/5why",
+      "description": "5 Why 分析法 — 连问五个为什么，挖出根本原因的分析方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-six-hats",
+      "source": "./plugins/decision/six-hats",
+      "description": "六顶思考帽 — 白/红/黑/黄/绿/蓝平行思维，团队讨论避免争论",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-systems",
+      "source": "./plugins/decision/systems",
+      "description": "系统思考 — 因果回路图识别杠杆解，看清动态关系的方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-premortem",
+      "source": "./plugins/decision/premortem",
+      "description": "事前验尸 — 假设已惨败倒推原因，提前规避风险的逆向思维",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-10-10-10",
+      "source": "./plugins/decision/10-10-10",
+      "description": "10/10/10 法则 — 10分钟/10个月/10年后审视，缓解短期情绪干扰",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-second-order",
+      "source": "./plugins/decision/second-order",
+      "description": "二阶思维 — 思考结果之后的结果，避免短视决策的深层分析方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-inversion",
+      "source": "./plugins/decision/inversion",
+      "description": "逆向思维 — 反过来想先研究失败，全面评估风险的逆向推理方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-decision-tree",
+      "source": "./plugins/decision/decision-tree",
+      "description": "决策树 — 选项、概率及结果的树状图，量化不确定决策方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-cynefin",
+      "source": "./plugins/decision/cynefin",
+      "description": "Cynefin 框架 — 简单/繁杂/复杂/混沌/无序五域，选择正确的应对策略",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-occams-razor",
+      "source": "./plugins/decision/occams-razor",
+      "description": "奥卡姆剃刀 — 若无必要勿增实体，选择最简解释的思维原则",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-hanlons-razor",
+      "source": "./plugins/decision/hanlons-razor",
+      "description": "汉隆剃刀 — 能用愚蠢解释就不要归于恶意，减少误判的认知工具",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-kt",
+      "source": "./plugins/decision/kt",
+      "description": "KT 决策法 — 情境→问题→决策→潜在问题，四步理性决策方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-delphi",
+      "source": "./plugins/decision/delphi",
+      "description": "德尔菲法 — 多轮背对背专家征询，群体意见收敛的决策方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-toc",
+      "source": "./plugins/decision/toc",
+      "description": "瓶颈理论(TOC) — 系统强度由最弱一环决定，识别并打破瓶颈的方法",
+      "version": "1.0.0",
+      "category": "decision"
+    },
+    {
+      "name": "thinking-swot",
+      "source": "./plugins/strategy/swot",
+      "description": "SWOT 分析 — 优势/劣势/机会/威胁，战略规划基础框架",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-pest",
+      "source": "./plugins/strategy/pest",
+      "description": "PEST 分析 — 政治/经济/社会/技术，宏观环境审视框架",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-porter-five-forces",
+      "source": "./plugins/strategy/porter-five-forces",
+      "description": "波特五力模型 — 供应商/买家/新进入者/替代品/现有竞争，行业竞争分析",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-3c",
+      "source": "./plugins/strategy/3c",
+      "description": "3C 战略三角 — 公司/顾客/竞争对手，战略整合分析框架",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-bcg",
+      "source": "./plugins/strategy/bcg",
+      "description": "波士顿矩阵(BCG) — 明星/金牛/问题/瘦狗，业务组合管理框架",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-ansoff",
+      "source": "./plugins/strategy/ansoff",
+      "description": "安索夫矩阵 — 老/新产品 × 老/新市场，增长策略分析框架",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-business-model-canvas",
+      "source": "./plugins/strategy/business-model-canvas",
+      "description": "商业模式画布 — 九大模块可视化，描述企业价值创造的工具",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-blue-ocean",
+      "source": "./plugins/strategy/blue-ocean",
+      "description": "蓝海战略 — 价值创新开创无人争抢的市场，差异化竞争方法",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-value-chain",
+      "source": "./plugins/strategy/value-chain",
+      "description": "价值链分析 — 基本活动+支持活动，成本与差异化优势分析",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-vrio",
+      "source": "./plugins/strategy/vrio",
+      "description": "VRIO 框架 — 价值/稀缺/难模仿/组织得当，持久竞争力评估工具",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-core-competence",
+      "source": "./plugins/strategy/core-competence",
+      "description": "核心竞争力 — 独特价值+难以复制，战略壁垒构建方法",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-flywheel",
+      "source": "./plugins/strategy/flywheel",
+      "description": "飞轮效应 — 各业务像咬合齿轮积累动量，长期增长战略",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-crossing-chasm",
+      "source": "./plugins/strategy/crossing-chasm",
+      "description": "跨越鸿沟 — 早期市场到主流市场的鸿沟，高科技产品推广策略",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-lean-startup",
+      "source": "./plugins/strategy/lean-startup",
+      "description": "精益创业 — MVP→衡量→认知，快速迭代验证的创业方法",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-disruptive-innovation",
+      "source": "./plugins/strategy/disruptive-innovation",
+      "description": "颠覆性创新 — 从低端/新市场切入，挑战在位巨头的创新策略",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-aarrr",
+      "source": "./plugins/strategy/aarrr",
+      "description": "AARRR 漏斗 — 获取→激活→留存→推荐→收入，用户增长分析框架",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-rfm",
+      "source": "./plugins/strategy/rfm",
+      "description": "RFM 模型 — 最近消费/频率/金额，客户价值衡量方法",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-kano",
+      "source": "./plugins/strategy/kano",
+      "description": "KANO 模型 — 基本型/期望型/兴奋型，需求优先级排序工具",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-stp",
+      "source": "./plugins/strategy/stp",
+      "description": "STP 营销 — 市场细分→目标选择→定位，战略营销三步法",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-4p",
+      "source": "./plugins/strategy/4p",
+      "description": "4P 营销组合 — 产品/价格/渠道/促销，营销战术框架",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-long-tail",
+      "source": "./plugins/strategy/long-tail",
+      "description": "长尾理论 — 冷门产品聚合的市场潜力，互联网商业模式",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-network-effects",
+      "source": "./plugins/strategy/network-effects",
+      "description": "网络效应 — 用户总量增加提升产品价值，平台经济分析工具",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-tech-adoption",
+      "source": "./plugins/strategy/tech-adoption",
+      "description": "技术采用生命周期 — 创新者→早期采用者→早期大众→晚期大众→落后者，产品扩散规律",
+      "version": "1.0.0",
+      "category": "strategy"
+    },
+    {
+      "name": "thinking-grow",
+      "source": "./plugins/leadership/grow",
+      "description": "GROW 教练模型 — 目标→现状→方案→意愿，辅导与赋能方法",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-situational-leadership",
+      "source": "./plugins/leadership/situational-leadership",
+      "description": "情境领导 — 告知/推销/参与/授权四种风格，根据准备度灵活管理",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-maslow",
+      "source": "./plugins/leadership/maslow",
+      "description": "马斯洛需求层次 — 生理→安全→归属→尊重→自我实现，理解人类动机",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-hertzberg",
+      "source": "./plugins/leadership/hertzberg",
+      "description": "赫兹伯格双因素 — 保健因素+激励因素，员工满意度管理方法",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-will-skill",
+      "source": "./plugins/leadership/will-skill",
+      "description": "能力意愿矩阵 — 能力强弱×意愿高低，员工分类管理工具",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-adkar",
+      "source": "./plugins/leadership/adkar",
+      "description": "ADKAR 变革模型 — 认知→渴望→知识→能力→强化，驱动组织变革",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-change-curve",
+      "source": "./plugins/leadership/change-curve",
+      "description": "变革曲线 — 震惊→否定→沮丧→接受→尝试→整合，管理变革情绪",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-fogg",
+      "source": "./plugins/leadership/fogg",
+      "description": "福格行为模型 — B=MAT（行为=动机×能力×提示），行为设计方法",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-habit-loop",
+      "source": "./plugins/leadership/habit-loop",
+      "description": "习惯回路 — 线索→惯常行为→奖赏，改变习惯的方法",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-double-loop",
+      "source": "./plugins/leadership/double-loop",
+      "description": "双环学习 — 纠正行为+深究前提假设，深层学习与改进方法",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-flow",
+      "source": "./plugins/leadership/flow",
+      "description": "心流 — 挑战与技能平衡时的最优体验，激发投入感的方法",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-bsc",
+      "source": "./plugins/leadership/bsc",
+      "description": "平衡计分卡 — 财务/客户/内部流程/学习成长，战略绩效管理工具",
+      "version": "1.0.0",
+      "category": "leadership"
+    },
+    {
+      "name": "thinking-feynman",
+      "source": "./plugins/learning/feynman",
+      "description": "费曼学习法 — 用教外行人的方式检验理解，深度学习方法",
+      "version": "1.0.0",
+      "category": "learning"
+    },
+    {
+      "name": "thinking-deliberate-practice",
+      "source": "./plugins/learning/deliberate-practice",
+      "description": "刻意练习 — 有目标、专注、跳出舒适区、含反馈的技能精进方法",
+      "version": "1.0.0",
+      "category": "learning"
+    },
+    {
+      "name": "thinking-learning-pyramid",
+      "source": "./plugins/learning/learning-pyramid",
+      "description": "学习金字塔 — 被动听讲留存最低主动教人最高，学习方法选择",
+      "version": "1.0.0",
+      "category": "learning"
+    },
+    {
+      "name": "thinking-dikw",
+      "source": "./plugins/learning/dikw",
+      "description": "DIKW 金字塔 — 数据→信息→知识→智慧，认知深化的层次模型",
+      "version": "1.0.0",
+      "category": "learning"
+    },
+    {
+      "name": "thinking-spaced-repetition",
+      "source": "./plugins/learning/spaced-repetition",
+      "description": "间隔重复 — 科学安排复习间隔，对抗遗忘曲线的记忆方法",
+      "version": "1.0.0",
+      "category": "learning"
+    },
+    {
+      "name": "thinking-bloom",
+      "source": "./plugins/learning/bloom",
+      "description": "布鲁姆认知分类 — 记忆→理解→应用→分析→评价→创造，思维能力层级",
+      "version": "1.0.0",
+      "category": "learning"
+    },
+    {
+      "name": "thinking-critical-thinking",
+      "source": "./plugins/learning/critical-thinking",
+      "description": "批判性思维 — 分析、评估、重建思维，独立思考的方法论",
+      "version": "1.0.0",
+      "category": "learning"
+    },
+    {
+      "name": "thinking-curse-of-knowledge",
+      "source": "./plugins/learning/curse-of-knowledge",
+      "description": "知识诅咒 — 知道某事后难以想象不知道的状态，教学与沟通的认知偏误",
+      "version": "1.0.0",
+      "category": "learning"
+    },
+    {
+      "name": "thinking-analogy",
+      "source": "./plugins/learning/analogy",
+      "description": "类比思维 — 用熟悉事物理解陌生概念，快速学习新领域的方法",
+      "version": "1.0.0",
+      "category": "learning"
+    },
+    {
+      "name": "thinking-design-thinking",
+      "source": "./plugins/innovation/design-thinking",
+      "description": "设计思维 — 共情→定义→构思→原型→测试，以人为中心的创新方法",
+      "version": "1.0.0",
+      "category": "innovation"
+    },
+    {
+      "name": "thinking-scamper",
+      "source": "./plugins/innovation/scamper",
+      "description": "SCAMPER 创新法 — 替代/合并/改造/调整/他用/消除/重排，七种创意技法",
+      "version": "1.0.0",
+      "category": "innovation"
+    },
+    {
+      "name": "thinking-disney-strategy",
+      "source": "./plugins/innovation/disney-strategy",
+      "description": "迪士尼创意策略 — 梦想家/实干家/批评家三角色，分角色激发创造力",
+      "version": "1.0.0",
+      "category": "innovation"
+    },
+    {
+      "name": "thinking-lateral",
+      "source": "./plugins/innovation/lateral",
+      "description": "横向思维 — 引入随机要素、挑战假设，突破性创意方法",
+      "version": "1.0.0",
+      "category": "innovation"
+    },
+    {
+      "name": "thinking-empathy-map",
+      "source": "./plugins/innovation/empathy-map",
+      "description": "同理心地图 — 所说/所想/所做/所感，用户洞察的设计工具",
+      "version": "1.0.0",
+      "category": "innovation"
+    },
+    {
+      "name": "thinking-journey-map",
+      "source": "./plugins/innovation/journey-map",
+      "description": "用户旅程地图 — 全流程体验、痛点和情绪可视化，用户体验优化工具",
+      "version": "1.0.0",
+      "category": "innovation"
+    },
+    {
+      "name": "thinking-subtraction",
+      "source": "./plugins/innovation/subtraction",
+      "description": "减法思维 — 系统性减少找到核心价值，极简设计方法",
+      "version": "1.0.0",
+      "category": "innovation"
+    },
+    {
+      "name": "thinking-pareto",
+      "source": "./plugins/cognitive-bias/pareto",
+      "description": "帕累托法则(二八定律) — 80%结果来自20%原因，聚焦关键少数",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-survivorship-bias",
+      "source": "./plugins/cognitive-bias/survivorship-bias",
+      "description": "幸存者偏差 — 过度关注成功者忽略沉默的失败，寻找失败案例",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-loss-aversion",
+      "source": "./plugins/cognitive-bias/loss-aversion",
+      "description": "损失厌恶 — 等量损失的痛苦远强于获得的快乐，量化得失减少情绪影响",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-sunk-cost",
+      "source": "./plugins/cognitive-bias/sunk-cost",
+      "description": "沉没成本谬误 — 因已付出而做出非理性继续投入，只看未来收益",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-confirmation-bias",
+      "source": "./plugins/cognitive-bias/confirmation-bias",
+      "description": "确认偏误 — 倾向寻找支持已有观点的信息，主动寻找反面证据",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-anchoring",
+      "source": "./plugins/cognitive-bias/anchoring",
+      "description": "锚定效应 — 初始信息过度影响后续判断，从多个角度独立评估",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-framing",
+      "source": "./plugins/cognitive-bias/framing",
+      "description": "框架效应 — 表述方式不同引发截然不同的反应，关注实质而非表述",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-dunning-kruger",
+      "source": "./plugins/cognitive-bias/dunning-kruger",
+      "description": "邓宁-克鲁格效应 — 能力差的人高估自己强者反而低估，寻求外部反馈",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-peak-end",
+      "source": "./plugins/cognitive-bias/peak-end",
+      "description": "峰终定律 — 体验评价取决于最高峰和结束时的感觉，优化关键时刻",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-fundamental-attribution",
+      "source": "./plugins/cognitive-bias/fundamental-attribution",
+      "description": "基本归因错误 — 归因他人行为为特质忽略环境，考虑情境因素",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-halo-effect",
+      "source": "./plugins/cognitive-bias/halo-effect",
+      "description": "光环效应 — 一方面好感扩散到其他方面，分维度独立评估",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-social-proof",
+      "source": "./plugins/cognitive-bias/social-proof",
+      "description": "社会认同 — 不确定时观察他人行动来指导自己，独立思考不被从众带偏",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-ikea-effect",
+      "source": "./plugins/cognitive-bias/ikea-effect",
+      "description": "宜家效应 — 对自己参与创造的事物给予更高估值，客观评估警惕情感溢价",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-scarcity-mindset",
+      "source": "./plugins/cognitive-bias/scarcity-mindset",
+      "description": "稀缺心态 — 资源匮乏俘获注意力导致管窥之见，保持全局视野",
+      "version": "1.0.0",
+      "category": "cognitive-bias"
+    },
+    {
+      "name": "thinking-compound",
+      "source": "./plugins/systems/compound",
+      "description": "复利思维 — 持续累积优势在时间作用下产生惊人效果，长期主义",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-margin-of-safety",
+      "source": "./plugins/systems/margin-of-safety",
+      "description": "安全边际 — 留足应对错误的冗余空间，风险管理方法",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-circle-of-competence",
+      "source": "./plugins/systems/circle-of-competence",
+      "description": "能力圈 — 清楚边界只在球场内竞争，专注优势领域",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-antifragile",
+      "source": "./plugins/systems/antifragile",
+      "description": "反脆弱 — 从混乱和不确定性中获益成长，应对不确定世界的方法",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-black-swan",
+      "source": "./plugins/systems/black-swan",
+      "description": "黑天鹅 — 极为罕见影响巨大的不可预测事件，风险意识工具",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-barbell",
+      "source": "./plugins/systems/barbell",
+      "description": "杠铃策略 — 一端极度保守一端极度冒险，收益与风险组合方法",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-entropy",
+      "source": "./plugins/systems/entropy",
+      "description": "熵增定律 — 孤立系统必趋向无序，管理本质是引入负熵",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-opportunity-cost",
+      "source": "./plugins/systems/opportunity-cost",
+      "description": "机会成本 — 为得到一个东西放弃的最大价值，资源分配方法",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-comparative-advantage",
+      "source": "./plugins/systems/comparative-advantage",
+      "description": "比较优势 — 专注效率相对最高的事，合作与分工的经济思维",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-path-dependence",
+      "source": "./plugins/systems/path-dependence",
+      "description": "路径依赖 — 初始选择自我强化影响未来走向，战略选择方法",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-supply-demand",
+      "source": "./plugins/systems/supply-demand",
+      "description": "供需法则 — 价格由供需关系决定，市场分析基石",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-tipping-point",
+      "source": "./plugins/systems/tipping-point",
+      "description": "引爆点 — 量变引发质变的关键门槛，流行与变革分析方法",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-mean-reversion",
+      "source": "./plugins/systems/mean-reversion",
+      "description": "均值回归 — 极端现象终向平均水平回归，预期管理工具",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-ecological-niche",
+      "source": "./plugins/systems/ecological-niche",
+      "description": "生态位 — 找到独特难以替代的生存空间，差异化竞争方法",
+      "version": "1.0.0",
+      "category": "systems"
+    },
+    {
+      "name": "thinking-redundancy",
+      "source": "./plugins/systems/redundancy",
+      "description": "冗余备份 — 为关键系统设置备份，工程与系统安全方法",
+      "version": "1.0.0",
+      "category": "systems"
+    }
+  ]
+}

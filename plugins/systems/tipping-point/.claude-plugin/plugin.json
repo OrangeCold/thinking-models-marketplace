@@ -1,0 +1,18 @@
+{
+  "name": "thinking-tipping-point",
+  "description": "引爆点思维模型 — 量变引发质变的关键门槛，流行与变革分析方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "tipping-point"
+  ],
+  "skills": [
+    "./skills/tipping-point"
+  ]
+}

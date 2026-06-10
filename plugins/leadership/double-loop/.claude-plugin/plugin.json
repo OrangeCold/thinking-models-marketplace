@@ -1,0 +1,18 @@
+{
+  "name": "thinking-double-loop",
+  "description": "双环学习思维模型 — 纠正行为+深究前提假设，深层学习与改进方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "leadership",
+    "double-loop"
+  ],
+  "skills": [
+    "./skills/double-loop"
+  ]
+}

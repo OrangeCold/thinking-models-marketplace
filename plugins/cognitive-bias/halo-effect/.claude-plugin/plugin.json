@@ -1,0 +1,18 @@
+{
+  "name": "thinking-halo-effect",
+  "description": "光环效应思维模型 — 一方面好感扩散到其他方面，分维度独立评估",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "cognitive-bias",
+    "halo-effect"
+  ],
+  "skills": [
+    "./skills/halo-effect"
+  ]
+}

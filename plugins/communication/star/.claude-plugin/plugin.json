@@ -1,0 +1,18 @@
+{
+  "name": "thinking-star",
+  "description": "STAR 法则思维模型 — 情境→任务→行动→结果，面试与复盘的经验叙事框架",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "communication",
+    "star"
+  ],
+  "skills": [
+    "./skills/star"
+  ]
+}

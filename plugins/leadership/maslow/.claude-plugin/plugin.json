@@ -1,0 +1,18 @@
+{
+  "name": "thinking-maslow",
+  "description": "马斯洛需求层次思维模型 — 生理→安全→归属→尊重→自我实现，理解人类动机",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "leadership",
+    "maslow"
+  ],
+  "skills": [
+    "./skills/maslow"
+  ]
+}

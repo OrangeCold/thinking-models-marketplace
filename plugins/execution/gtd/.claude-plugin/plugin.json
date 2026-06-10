@@ -1,0 +1,18 @@
+{
+  "name": "thinking-gtd",
+  "description": "GTD 工作法思维模型 — 收集→整理→组织→回顾→执行，清空大脑专注当下",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "execution",
+    "gtd"
+  ],
+  "skills": [
+    "./skills/gtd"
+  ]
+}

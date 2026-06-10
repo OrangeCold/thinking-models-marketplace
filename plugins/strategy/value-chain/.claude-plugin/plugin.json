@@ -1,0 +1,18 @@
+{
+  "name": "thinking-value-chain",
+  "description": "价值链分析思维模型 — 基本活动+支持活动，成本与差异化优势分析",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "value-chain"
+  ],
+  "skills": [
+    "./skills/value-chain"
+  ]
+}

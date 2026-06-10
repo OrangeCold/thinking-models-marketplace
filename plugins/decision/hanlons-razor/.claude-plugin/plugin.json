@@ -1,0 +1,18 @@
+{
+  "name": "thinking-hanlons-razor",
+  "description": "汉隆剃刀思维模型 — 能用愚蠢解释就不要归于恶意，减少误判的认知工具",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "hanlons-razor"
+  ],
+  "skills": [
+    "./skills/hanlons-razor"
+  ]
+}

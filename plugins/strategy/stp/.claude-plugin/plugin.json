@@ -1,0 +1,18 @@
+{
+  "name": "thinking-stp",
+  "description": "STP 营销思维模型 — 市场细分→目标选择→定位，战略营销三步法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "stp"
+  ],
+  "skills": [
+    "./skills/stp"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "thinking-4p",
+  "description": "4P 营销组合思维模型 — 产品/价格/渠道/促销，营销战术框架",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "4p"
+  ],
+  "skills": [
+    "./skills/4p"
+  ]
+}

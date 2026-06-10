@@ -1,0 +1,18 @@
+{
+  "name": "thinking-scamper",
+  "description": "SCAMPER 创新法思维模型 — 替代/合并/改造/调整/他用/消除/重排，七种创意技法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "innovation",
+    "scamper"
+  ],
+  "skills": [
+    "./skills/scamper"
+  ]
+}

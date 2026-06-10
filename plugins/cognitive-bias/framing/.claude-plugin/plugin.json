@@ -1,0 +1,18 @@
+{
+  "name": "thinking-framing",
+  "description": "框架效应思维模型 — 表述方式不同引发截然不同的反应，关注实质而非表述",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "cognitive-bias",
+    "framing"
+  ],
+  "skills": [
+    "./skills/framing"
+  ]
+}

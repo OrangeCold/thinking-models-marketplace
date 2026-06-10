@@ -1,0 +1,18 @@
+{
+  "name": "thinking-compound",
+  "description": "复利思维思维模型 — 持续累积优势在时间作用下产生惊人效果，长期主义",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "compound"
+  ],
+  "skills": [
+    "./skills/compound"
+  ]
+}

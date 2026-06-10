@@ -1,0 +1,18 @@
+{
+  "name": "thinking-antifragile",
+  "description": "反脆弱思维模型 — 从混乱和不确定性中获益成长，应对不确定世界的方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "antifragile"
+  ],
+  "skills": [
+    "./skills/antifragile"
+  ]
+}

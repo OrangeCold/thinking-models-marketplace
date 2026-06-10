@@ -1,0 +1,18 @@
+{
+  "name": "thinking-sbi",
+  "description": "SBI 反馈模型思维模型 — 情境→行为→影响，客观不伤人的结构化反馈方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "communication",
+    "sbi"
+  ],
+  "skills": [
+    "./skills/sbi"
+  ]
+}

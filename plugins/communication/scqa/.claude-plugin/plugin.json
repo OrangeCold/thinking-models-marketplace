@@ -1,0 +1,18 @@
+{
+  "name": "thinking-scqa",
+  "description": "SCQA 思维模型思维模型 — 情境→冲突→问题→答案，突出方案价值的问题驱动表达",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "communication",
+    "scqa"
+  ],
+  "skills": [
+    "./skills/scqa"
+  ]
+}

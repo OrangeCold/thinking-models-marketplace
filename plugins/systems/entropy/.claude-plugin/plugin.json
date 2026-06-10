@@ -1,0 +1,18 @@
+{
+  "name": "thinking-entropy",
+  "description": "熵增定律思维模型 — 孤立系统必趋向无序，管理本质是引入负熵",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "systems",
+    "entropy"
+  ],
+  "skills": [
+    "./skills/entropy"
+  ]
+}

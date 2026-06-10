@@ -1,0 +1,18 @@
+{
+  "name": "thinking-flow",
+  "description": "心流思维模型 — 挑战与技能平衡时的最优体验，激发投入感的方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "leadership",
+    "flow"
+  ],
+  "skills": [
+    "./skills/flow"
+  ]
+}

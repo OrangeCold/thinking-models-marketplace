@@ -1,0 +1,18 @@
+{
+  "name": "thinking-pomodoro",
+  "description": "番茄工作法思维模型 — 25分钟专注+5分钟休息，对抗分心的时间管理技巧",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "execution",
+    "pomodoro"
+  ],
+  "skills": [
+    "./skills/pomodoro"
+  ]
+}

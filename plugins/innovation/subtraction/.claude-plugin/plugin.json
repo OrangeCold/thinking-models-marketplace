@@ -1,0 +1,18 @@
+{
+  "name": "thinking-subtraction",
+  "description": "减法思维思维模型 — 系统性减少找到核心价值，极简设计方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "innovation",
+    "subtraction"
+  ],
+  "skills": [
+    "./skills/subtraction"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "thinking-eisenhower",
+  "description": "时间管理四象限思维模型 — 按重要/紧急划分，投入第二象限",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "execution",
+    "eisenhower"
+  ],
+  "skills": [
+    "./skills/eisenhower"
+  ]
+}

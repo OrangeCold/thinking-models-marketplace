@@ -1,0 +1,18 @@
+{
+  "name": "thinking-inversion",
+  "description": "逆向思维思维模型 — 反过来想先研究失败，全面评估风险的逆向推理方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "decision",
+    "inversion"
+  ],
+  "skills": [
+    "./skills/inversion"
+  ]
+}

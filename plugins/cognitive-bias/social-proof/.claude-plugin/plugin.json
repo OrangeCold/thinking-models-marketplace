@@ -1,0 +1,18 @@
+{
+  "name": "thinking-social-proof",
+  "description": "社会认同思维模型 — 不确定时观察他人行动来指导自己，独立思考不被从众带偏",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "cognitive-bias",
+    "social-proof"
+  ],
+  "skills": [
+    "./skills/social-proof"
+  ]
+}

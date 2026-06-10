@@ -1,0 +1,18 @@
+{
+  "name": "thinking-fogg",
+  "description": "福格行为模型思维模型 — B=MAT（行为=动机×能力×提示），行为设计方法",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "leadership",
+    "fogg"
+  ],
+  "skills": [
+    "./skills/fogg"
+  ]
+}

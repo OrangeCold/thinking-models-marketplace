@@ -1,0 +1,18 @@
+{
+  "name": "thinking-change-curve",
+  "description": "变革曲线思维模型 — 震惊→否定→沮丧→接受→尝试→整合，管理变革情绪",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "leadership",
+    "change-curve"
+  ],
+  "skills": [
+    "./skills/change-curve"
+  ]
+}

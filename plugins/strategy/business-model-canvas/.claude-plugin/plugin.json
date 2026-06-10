@@ -1,0 +1,18 @@
+{
+  "name": "thinking-business-model-canvas",
+  "description": "商业模式画布思维模型 — 九大模块可视化，描述企业价值创造的工具",
+  "version": "1.0.0",
+  "author": {
+    "name": "thinking-models-community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thinking-model",
+    "mental-model",
+    "strategy",
+    "business-model-canvas"
+  ],
+  "skills": [
+    "./skills/business-model-canvas"
+  ]
+}
